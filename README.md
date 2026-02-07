@@ -9,7 +9,7 @@ A simple web project.
 ## How to Open
 
 1. **Double-click** `index.html` to open it in your default browser
-   
+
    OR
 
 2. **Right-click** `index.html` → "Open with" → Choose your preferred browser (Chrome, Firefox, Edge, etc.)
